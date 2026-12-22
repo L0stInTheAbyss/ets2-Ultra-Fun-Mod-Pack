@@ -1,0 +1,1266 @@
+{
+ "vehicle/truck/daf.xf/engine/mx265.sii": {
+  "torque": 6174,
+  "mult": 3.478,
+  "base": 1775.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf/engine/mx300.sii": {
+  "torque": 6174,
+  "mult": 3.087,
+  "base": 2000.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf/engine/mx340.sii": {
+  "torque": 6174,
+  "mult": 2.684,
+  "base": 2300.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf/engine/mx375.sii": {
+  "torque": 6174,
+  "mult": 2.469,
+  "base": 2500.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx11_270.sii": {
+  "torque": 6090,
+  "mult": 3.383,
+  "base": 1800.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx11_320.sii": {
+  "torque": 6090,
+  "mult": 2.9,
+  "base": 2100.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx11_330.sii": {
+  "torque": 6092,
+  "mult": 2.769,
+  "base": 2200.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx13_303.sii": {
+  "torque": 6090,
+  "mult": 3.045,
+  "base": 2000.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx13_340.sii": {
+  "torque": 6090,
+  "mult": 2.648,
+  "base": 2300.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx13_355.sii": {
+  "torque": 6087,
+  "mult": 2.59,
+  "base": 2350.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx13_375.sii": {
+  "torque": 6087,
+  "mult": 2.435,
+  "base": 2500.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/daf.xf_euro6/engine/mx13_390.sii": {
+  "torque": 6087,
+  "mult": 2.435,
+  "base": 2500.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor11_420hp.sii": {
+  "torque": 6090,
+  "mult": 3.205,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor11_460hp.sii": {
+  "torque": 6097,
+  "mult": 2.836,
+  "base": 2150.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor13_500hp.sii": {
+  "torque": 6090,
+  "mult": 2.648,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor13_560hp.sii": {
+  "torque": 6087,
+  "mult": 2.435,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor9_310hp.sii": {
+  "torque": 6097,
+  "mult": 4.69,
+  "base": 1300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor9_330hp.sii": {
+  "torque": 6097,
+  "mult": 4.355,
+  "base": 1400.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor9_360hp.sii": {
+  "torque": 6090,
+  "mult": 3.691,
+  "base": 1650.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.hiway/engine/cursor9_400hp.sii": {
+  "torque": 6097,
+  "mult": 3.586,
+  "base": 1700.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor10_420hp.sii": {
+  "torque": 6090,
+  "mult": 3.205,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor10_450hp.sii": {
+  "torque": 6090,
+  "mult": 2.9,
+  "base": 2100.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor13_500hp.sii": {
+  "torque": 6090,
+  "mult": 2.648,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor13_560hp.sii": {
+  "torque": 6087,
+  "mult": 2.435,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor8_310hp.sii": {
+  "torque": 6097,
+  "mult": 4.69,
+  "base": 1300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor8_330hp.sii": {
+  "torque": 6097,
+  "mult": 4.355,
+  "base": 1400.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/iveco.stralis/engine/cursor8_360hp.sii": {
+  "torque": 6090,
+  "mult": 4.06,
+  "base": 1500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2066_235.sii": {
+  "torque": 6197,
+  "mult": 3.873,
+  "base": 1600.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2066_265.sii": {
+  "torque": 6195,
+  "mult": 3.442,
+  "base": 1800.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2066_294.sii": {
+  "torque": 6197,
+  "mult": 3.262,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2676_324.sii": {
+  "torque": 6200,
+  "mult": 2.952,
+  "base": 2100.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2676_353.sii": {
+  "torque": 6195,
+  "mult": 2.693,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2676_397.sii": {
+  "torque": 6200,
+  "mult": 2.48,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx/engine/d2868_500.sii": {
+  "torque": 6197,
+  "mult": 2.066,
+  "base": 3000.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d1556_243.sii": {
+  "torque": 5490,
+  "mult": 3.431,
+  "base": 1600.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d1556_265.sii": {
+  "torque": 5487,
+  "mult": 3.228,
+  "base": 1700.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d1556_294.sii": {
+  "torque": 5490,
+  "mult": 3.05,
+  "base": 1800.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2066_265.sii": {
+  "torque": 5469,
+  "mult": 3.038,
+  "base": 1800.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2066_294.sii": {
+  "torque": 5469,
+  "mult": 2.878,
+  "base": 1900.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2676_309.sii": {
+  "torque": 5477,
+  "mult": 2.608,
+  "base": 2100.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2676_324.sii": {
+  "torque": 5471,
+  "mult": 2.605,
+  "base": 2100.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2676_338.sii": {
+  "torque": 5477,
+  "mult": 2.382,
+  "base": 2300.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2676_353.sii": {
+  "torque": 5469,
+  "mult": 2.378,
+  "base": 2300.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d2676_368.sii": {
+  "torque": 5477,
+  "mult": 2.191,
+  "base": 2500.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d3876_382.sii": {
+  "torque": 5480,
+  "mult": 2.192,
+  "base": 2500.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d3876_397.sii": {
+  "torque": 5473,
+  "mult": 2.027,
+  "base": 2700.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d3876_412.sii": {
+  "torque": 5480,
+  "mult": 2.029,
+  "base": 2700.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d3876_427.sii": {
+  "torque": 5473,
+  "mult": 1.887,
+  "base": 2900.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d3876_471.sii": {
+  "torque": 5480,
+  "mult": 1.827,
+  "base": 3000.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/man.tgx_euro6/engine/d3876_471a.sii": {
+  "torque": 5480,
+  "mult": 1.827,
+  "base": 3000.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1832ls.sii": {
+  "torque": 6385,
+  "mult": 3.87,
+  "base": 1650.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1836ls.sii": {
+  "torque": 6385,
+  "mult": 3.451,
+  "base": 1850.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1841ls.sii": {
+  "torque": 6434,
+  "mult": 3.217,
+  "base": 2000.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1844ls.sii": {
+  "torque": 6373,
+  "mult": 3.035,
+  "base": 2100.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1846ls.sii": {
+  "torque": 6434,
+  "mult": 2.925,
+  "base": 2200.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1848ls.sii": {
+  "torque": 6432,
+  "mult": 2.796,
+  "base": 2300.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1851ls.sii": {
+  "torque": 6365,
+  "mult": 2.652,
+  "base": 2400.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1855ls.sii": {
+  "torque": 6365,
+  "mult": 2.448,
+  "base": 2600.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros/engine/1860ls.sii": {
+  "torque": 6362,
+  "mult": 2.272,
+  "base": 2800.0,
+  "rpm_limit": 2000.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1842.sii": {
+  "torque": 6375,
+  "mult": 3.036,
+  "base": 2100.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1845.sii": {
+  "torque": 6374,
+  "mult": 2.897,
+  "base": 2200.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1848.sii": {
+  "torque": 6374,
+  "mult": 2.771,
+  "base": 2300.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1851.sii": {
+  "torque": 6374,
+  "mult": 2.55,
+  "base": 2500.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1852.sii": {
+  "torque": 6300,
+  "mult": 2.423,
+  "base": 2600.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1858.sii": {
+  "torque": 6297,
+  "mult": 2.249,
+  "base": 2800.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/mercedes.actros2014/engine/engine_1863.sii": {
+  "torque": 6340,
+  "mult": 2.113,
+  "base": 3000.0,
+  "rpm_limit": 2300.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.magnum/engine/dxi13_440.sii": {
+  "torque": 6011,
+  "mult": 2.732,
+  "base": 2200.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.magnum/engine/dxi13_480.sii": {
+  "torque": 6014,
+  "mult": 2.506,
+  "base": 2400.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.magnum/engine/dxi13_520.sii": {
+  "torque": 6014,
+  "mult": 2.358,
+  "base": 2550.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.premium/engine/dxi11_380.sii": {
+  "torque": 6014,
+  "mult": 3.341,
+  "base": 1800.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.premium/engine/dxi11_430.sii": {
+  "torque": 6014,
+  "mult": 2.948,
+  "base": 2040.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.premium/engine/dxi11_460.sii": {
+  "torque": 6011,
+  "mult": 2.732,
+  "base": 2200.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.t/engine/de13tc_440.sii": {
+  "torque": 7357,
+  "mult": 2.943,
+  "base": 2500.0,
+  "rpm_limit": 1900.0,
+  "curve": true,
+  "shift_rpm": 1250.0
+ },
+ "vehicle/truck/renault.t/engine/de13tc_480.sii": {
+  "torque": 7424,
+  "mult": 2.75,
+  "base": 2700.0,
+  "rpm_limit": 1900.0,
+  "curve": true,
+  "shift_rpm": 1250.0
+ },
+ "vehicle/truck/renault.t/engine/dti11_380.sii": {
+  "torque": 6096,
+  "mult": 3.387,
+  "base": 1800.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.t/engine/dti11_430.sii": {
+  "torque": 6119,
+  "mult": 2.985,
+  "base": 2050.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.t/engine/dti11_460.sii": {
+  "torque": 6106,
+  "mult": 2.775,
+  "base": 2200.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.t/engine/dti13_440.sii": {
+  "torque": 6064,
+  "mult": 2.756,
+  "base": 2200.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.t/engine/dti13_480.sii": {
+  "torque": 6076,
+  "mult": 2.532,
+  "base": 2400.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/renault.t/engine/dti13_520.sii": {
+  "torque": 6104,
+  "mult": 2.394,
+  "base": 2550.0,
+  "rpm_limit": 2100.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc12_380.sii": {
+  "torque": 5973,
+  "mult": 3.144,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc12_420.sii": {
+  "torque": 5973,
+  "mult": 2.844,
+  "base": 2100.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc13_360.sii": {
+  "torque": 5973,
+  "mult": 3.229,
+  "base": 1850.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc13_400.sii": {
+  "torque": 5973,
+  "mult": 2.844,
+  "base": 2100.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc13_440.sii": {
+  "torque": 5973,
+  "mult": 2.597,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc13_440_2.sii": {
+  "torque": 5973,
+  "mult": 2.597,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc13_480.sii": {
+  "torque": 5973,
+  "mult": 2.389,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc13_480_2.sii": {
+  "torque": 5973,
+  "mult": 2.389,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc16_500.sii": {
+  "torque": 5973,
+  "mult": 2.389,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc16_560.sii": {
+  "torque": 5971,
+  "mult": 2.211,
+  "base": 2700.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc16_620.sii": {
+  "torque": 5971,
+  "mult": 1.99,
+  "base": 3000.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r/engine/dc16_730.sii": {
+  "torque": 5973,
+  "mult": 1.707,
+  "base": 3500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_370.sii": {
+  "torque": 6095,
+  "mult": 3.208,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_410.sii": {
+  "torque": 6098,
+  "mult": 2.836,
+  "base": 2150.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_420s.sii": {
+  "torque": 8096,
+  "mult": 3.52,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_450.sii": {
+  "torque": 6098,
+  "mult": 2.595,
+  "base": 2350.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_460s.sii": {
+  "torque": 8096,
+  "mult": 3.238,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_500.sii": {
+  "torque": 6126,
+  "mult": 2.402,
+  "base": 2550.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_500s.sii": {
+  "torque": 8180,
+  "mult": 3.087,
+  "base": 2650.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc13_560s.sii": {
+  "torque": 8180,
+  "mult": 2.921,
+  "base": 2800.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_520.sii": {
+  "torque": 6126,
+  "mult": 2.269,
+  "base": 2700.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_580.sii": {
+  "torque": 6111,
+  "mult": 2.037,
+  "base": 3000.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_590.sii": {
+  "torque": 6059,
+  "mult": 1.987,
+  "base": 3050.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_650.sii": {
+  "torque": 6062,
+  "mult": 1.837,
+  "base": 3300.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_660.sii": {
+  "torque": 6045,
+  "mult": 1.832,
+  "base": 3300.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_730.sii": {
+  "torque": 6060,
+  "mult": 1.731,
+  "base": 3500.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.r_2016/engine/dc16_770.sii": {
+  "torque": 6062,
+  "mult": 1.638,
+  "base": 3700.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_370.sii": {
+  "torque": 6095,
+  "mult": 3.208,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_410.sii": {
+  "torque": 6098,
+  "mult": 2.836,
+  "base": 2150.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_420s.sii": {
+  "torque": 8096,
+  "mult": 3.52,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_450.sii": {
+  "torque": 6098,
+  "mult": 2.595,
+  "base": 2350.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_460s.sii": {
+  "torque": 8096,
+  "mult": 3.238,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_500.sii": {
+  "torque": 6126,
+  "mult": 2.402,
+  "base": 2550.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_500s.sii": {
+  "torque": 8180,
+  "mult": 3.087,
+  "base": 2650.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc13_560s.sii": {
+  "torque": 8180,
+  "mult": 2.921,
+  "base": 2800.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1150.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_520.sii": {
+  "torque": 6126,
+  "mult": 2.269,
+  "base": 2700.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_580.sii": {
+  "torque": 6111,
+  "mult": 2.037,
+  "base": 3000.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_590.sii": {
+  "torque": 6059,
+  "mult": 1.987,
+  "base": 3050.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_650.sii": {
+  "torque": 6062,
+  "mult": 1.837,
+  "base": 3300.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_660.sii": {
+  "torque": 6045,
+  "mult": 1.832,
+  "base": 3300.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_730.sii": {
+  "torque": 6060,
+  "mult": 1.731,
+  "base": 3500.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.s_2016/engine/dc16_770.sii": {
+  "torque": 6062,
+  "mult": 1.638,
+  "base": 3700.0,
+  "rpm_limit": 2500.0,
+  "curve": true,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc12_380.sii": {
+  "torque": 5973,
+  "mult": 3.144,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc12_420.sii": {
+  "torque": 5973,
+  "mult": 2.844,
+  "base": 2100.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_360.sii": {
+  "torque": 5973,
+  "mult": 3.229,
+  "base": 1850.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_370.sii": {
+  "torque": 5973,
+  "mult": 3.144,
+  "base": 1900.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_400.sii": {
+  "torque": 5973,
+  "mult": 2.844,
+  "base": 2100.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_410.sii": {
+  "torque": 5973,
+  "mult": 2.778,
+  "base": 2150.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_440.sii": {
+  "torque": 5973,
+  "mult": 2.597,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_440_2.sii": {
+  "torque": 5973,
+  "mult": 2.597,
+  "base": 2300.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_450.sii": {
+  "torque": 5973,
+  "mult": 2.542,
+  "base": 2350.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_480.sii": {
+  "torque": 5973,
+  "mult": 2.489,
+  "base": 2400.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_480_2.sii": {
+  "torque": 5973,
+  "mult": 2.389,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc13_490.sii": {
+  "torque": 5973,
+  "mult": 2.342,
+  "base": 2550.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_500.sii": {
+  "torque": 5973,
+  "mult": 2.389,
+  "base": 2500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_520.sii": {
+  "torque": 5971,
+  "mult": 2.211,
+  "base": 2700.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_560.sii": {
+  "torque": 5971,
+  "mult": 2.211,
+  "base": 2700.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_580.sii": {
+  "torque": 5973,
+  "mult": 2.025,
+  "base": 2950.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_620.sii": {
+  "torque": 5971,
+  "mult": 1.99,
+  "base": 3000.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_730.sii": {
+  "torque": 5973,
+  "mult": 1.707,
+  "base": 3500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/scania.streamline/engine/dc16_730_2.sii": {
+  "torque": 5973,
+  "mult": 1.707,
+  "base": 3500.0,
+  "rpm_limit": 2500.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d13c420.sii": {
+  "torque": 6014,
+  "mult": 2.864,
+  "base": 2100.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d13c460.sii": {
+  "torque": 6014,
+  "mult": 2.615,
+  "base": 2300.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d13c500.sii": {
+  "torque": 6011,
+  "mult": 2.404,
+  "base": 2500.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d13c540.sii": {
+  "torque": 6014,
+  "mult": 2.313,
+  "base": 2600.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d16g540.sii": {
+  "torque": 6011,
+  "mult": 2.268,
+  "base": 2650.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d16g600.sii": {
+  "torque": 6014,
+  "mult": 2.148,
+  "base": 2800.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d16g700.sii": {
+  "torque": 6014,
+  "mult": 1.909,
+  "base": 3150.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16/engine/d16g750.sii": {
+  "torque": 6014,
+  "mult": 1.694,
+  "base": 3550.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d13c420.sii": {
+  "torque": 6014,
+  "mult": 2.864,
+  "base": 2100.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d13c460.sii": {
+  "torque": 6014,
+  "mult": 2.615,
+  "base": 2300.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d13c500.sii": {
+  "torque": 6011,
+  "mult": 2.404,
+  "base": 2500.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d13c540.sii": {
+  "torque": 6014,
+  "mult": 2.313,
+  "base": 2600.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d13k460.sii": {
+  "torque": 6014,
+  "mult": 2.615,
+  "base": 2300.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d16g540.sii": {
+  "torque": 6011,
+  "mult": 2.268,
+  "base": 2650.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d16g600.sii": {
+  "torque": 6014,
+  "mult": 2.148,
+  "base": 2800.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d16g700.sii": {
+  "torque": 6014,
+  "mult": 1.909,
+  "base": 3150.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ },
+ "vehicle/truck/volvo.fh16_2012/engine/d16g750.sii": {
+  "torque": 6014,
+  "mult": 1.694,
+  "base": 3550.0,
+  "rpm_limit": 3000.0,
+  "curve": false,
+  "shift_rpm": 1400.0
+ }
+}

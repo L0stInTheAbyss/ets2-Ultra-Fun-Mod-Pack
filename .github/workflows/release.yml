@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify pack is present
+        run: |
+          test -f dist/ConvoyFunPack_v1.6.scs
+          test -f dist/ConvoyFunPack_v1.6_Buddy.zip
+
+      - name: Publish GitHub release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/ConvoyFunPack_v*.scs
+            dist/ConvoyFunPack_v*_Buddy.zip
+            dist/ConvoyFastTrucks_v*.scs
+            dist/ConvoyNoDamage_v*.scs
+            dist/ConvoyRichMoney_v*.scs
+            dist/README_Convoy.txt
+          generate_release_notes: true

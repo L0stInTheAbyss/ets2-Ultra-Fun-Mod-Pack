@@ -1,0 +1,18 @@
+# Local game files / build workspace (never commit)
+game_defs/
+build/
+_test_moddir/
+old_mods_backup/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
