@@ -1,11 +1,12 @@
-CONVOY FUN PACK v1.6 - Fast Trucks + No Damage + Rich Jobs
+CONVOY FUN PACK v1.7 - Fast Trucks + No Damage + Rich Jobs
 
 FAST TRUCKS (ETS2 1.62.x)
-- 4x kalibriertes Drehmoment pro Motor (alle 158) -> 0-100 km/h in ca. 6,1 s (Solo-Traktor)
-- 0-100 km/h: 5,7-6,1 s (Solo-Traktor, alle 158 Motoren)
+- 4x kalibriertes Drehmoment pro Motor (alle 203: Basis + DLC-Trucks) -> 0-100 km/h in ca. 6,1 s (Solo-Traktor)
+- DLC-Trucks abgedeckt: Volvo FH 2021/2024, Scania S 2024, MAN TGX 2020, DAF 2021/XD/XF Electric, Iveco S-Way, Renault E-Tech T
+- 0-100 km/h: 5,7-6,1 s (Solo-Traktor, alle 203 Motoren)
 - Mit beladenem Trailer dauert es laenger (Modell kennt nur Solo-Traktor als Referenz)
-- Kein Spritverbrauch: consumption_coef 0.0 + adblue_consumption 0.0 bei allen 158 Motoren
-- Alle 154 Getriebe: Achsuebersetzung x0.8 + hoechster Gang x0.8
+- Kein Spritverbrauch: consumption_coef 0.0 + adblue_consumption 0.0 bei allen 203 Motoren
+- Alle 195 Getriebe: Achsuebersetzung x0.8 + hoechster Gang x0.8
 - Motoren mit rpm_limit ohne Drehmomentkurve: rpm_limit auf 3000 angehoben
 - Topspeed auf 200 km/h begrenzt (game_data.sii: truck_speed_limit 200) -> Speed Limiter in Optionen > Gameplay AN lassen!
 - Ohne Speed Limiter: 214-338 km/h je nach Motor/Getriebe; mit Limiter exakt 200 km/h.

@@ -18,10 +18,13 @@ Locate `def.scs` in your ETS2 installation, e.g.:
 D:\SteamLibrary\steamapps\common\Euro Truck Simulator 2\def.scs
 ```
 
-Extract only `/def`:
+Extract only `/def` from base and from the truck DLCs (the builder also handles DLC trucks):
 
 ```powershell
-extractor.exe "D:\SteamLibrary\steamapps\common\Euro Truck Simulator 2\def.scs" -d game_defs -p=/def -q
+extractor.exe "D:\...\Euro Truck Simulator 2\def.scs" -d game_defs -p=/def -q
+foreach ($d in Get-ChildItem "D:\...\Euro Truck Simulator 2\dlc_*.scs") {
+  extractor.exe $d.FullName -d game_defs -f='*def/vehicle/truck/*/engine/*,*def/vehicle/truck/*/transmission/*' -q
+}
 ```
 
 After extraction the definitions are at:
@@ -70,10 +73,10 @@ The builder reads `scripts/torque_calibration.json` and applies:
 Outputs in `dist/`:
 
 ```
-ConvoyFunPack_v1.6.scs          (all features)
-ConvoyFastTrucks_v1.6.scs       (engines + gearboxes + speed limit + fuel)
-ConvoyNoDamage_v1.6.scs         (damage + used trucks)
-ConvoyRichMoney_v1.6.scs        (economy + bank + police)
+ConvoyFunPack_v1.7.scs          (all features)
+ConvoyFastTrucks_v1.7.scs       (engines + gearboxes + speed limit + fuel)
+ConvoyNoDamage_v1.7.scs         (damage + used trucks)
+ConvoyRichMoney_v1.7.scs        (economy + bank + police)
 README_Convoy.txt
 ```
 
@@ -82,7 +85,7 @@ README_Convoy.txt
 In `scripts/build_mods.py`:
 
 - `TORQUE_BOOST = 4.0` — multiplier on top of the 10 s calibration (4.0 → ~6 s)
-- `VERSION = "1.6"` — bump for a new release
+- `VERSION = "1.7"` — bump for a new release
 - Differential factor `0.8` and top-gear factor `0.8` in `build_fast`
 - `truck_speed_limit` value `200`
 

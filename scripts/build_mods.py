@@ -8,7 +8,7 @@ SRC = Path(os.environ.get("ETS2_DEF_DIR", str(ROOT / "game_defs" / "def")))
 BUILD = ROOT / "build"
 SHARE = ROOT / "dist"
 MOD_INSTALL = Path(os.environ.get("ETS2_MOD_DIR", str(Path.home() / "Documents" / "Euro Truck Simulator 2" / "mod")))
-VERSION = "1.6"
+VERSION = "1.7"
 TORQUE_MULT = 2.5  # fallback if torque_calibration.json is missing
 TORQUE_BOOST = 4.0  # 0-100 ~6.1s, top speed capped at 200
 CAL_PATH = ROOT / "scripts" / "torque_calibration.json"
@@ -76,6 +76,10 @@ def build_fast(build_dir: Path, stats: dict):
             else:
                 text, n = re.subn(r"^([ \t]*volume[ \t]*:[ \t]*[0-9.]+[^\n]*)$",
                                   r"\1\n\tconsumption_coef: 0.0", text, count=1, flags=re.M)
+                if n != 1:
+                    # electric engines have no volume line -> insert after torque
+                    text, n = re.subn(r"^([ \t]*torque[ \t]*:[ \t]*[0-9.]+[^\n]*)$",
+                                      r"\1\n\tconsumption_coef: 0.0", text, count=1, flags=re.M)
                 if n != 1:
                     raise RuntimeError(f"consumption_coef insert in {rel}: {n}")
             if re.search(r"^\s*adblue_consumption\s*:", text, re.M):
@@ -250,10 +254,11 @@ Mods deaktivieren Achievements; vorher Savegame-Backup empfohlen.
 """
 
 DESC_FAST = """FAST TRUCKS (ETS2 1.62.x)
-- 4x kalibriertes Drehmoment pro Motor (alle 158) -> 0-100 km/h in ca. 6,1 s (Solo-Traktor)\n- 0-100 km/h: 5,7-6,1 s (Solo-Traktor, alle 158 Motoren)
+- 4x kalibriertes Drehmoment pro Motor (alle 203: Basis + DLC-Trucks) -> 0-100 km/h in ca. 6,1 s (Solo-Traktor)
+- DLC-Trucks abgedeckt: Volvo FH 2021/2024, Scania S 2024, MAN TGX 2020, DAF 2021/XD/XF Electric, Iveco S-Way, Renault E-Tech T\n- 0-100 km/h: 5,7-6,1 s (Solo-Traktor, alle 203 Motoren)
 - Mit beladenem Trailer dauert es laenger (Modell kennt nur Solo-Traktor als Referenz)
-- Kein Spritverbrauch: consumption_coef 0.0 + adblue_consumption 0.0 bei allen 158 Motoren
-- Alle 154 Getriebe: Achsuebersetzung x0.8 + hoechster Gang x0.8
+- Kein Spritverbrauch: consumption_coef 0.0 + adblue_consumption 0.0 bei allen 203 Motoren
+- Alle 195 Getriebe: Achsuebersetzung x0.8 + hoechster Gang x0.8
 - Motoren mit rpm_limit ohne Drehmomentkurve: rpm_limit auf 3000 angehoben
 - Topspeed auf 200 km/h begrenzt (game_data.sii: truck_speed_limit 200) -> Speed Limiter in Optionen > Gameplay AN lassen!
 - Ohne Speed Limiter: 214-338 km/h je nach Motor/Getriebe; mit Limiter exakt 200 km/h.
@@ -302,7 +307,6 @@ def main():
         b = BUILD / folder
         b.mkdir(parents=True, exist_ok=True)
         builder(b, stats)
-        (b / "manifest.sii").write_text(manifest(unit, title, desc), encoding="utf-8")
         (b / "description.txt").write_text(desc, encoding="utf-8")
         out = SHARE / f"{folder}_v{VERSION}.scs"
         zip_mod(b, out)
@@ -320,9 +324,6 @@ def main():
                 shutil.copy2(p, dst)
     combo_desc = (f"CONVOY FUN PACK v{VERSION} - Fast Trucks + No Damage + Rich Jobs\n\n"
                   + DESC_FAST + "\n" + DESC_NODAMAGE + "\n" + DESC_MONEY)
-    (combo / "manifest.sii").write_text(
-        manifest("convoy_fun_pack", "Convoy Fun Pack (Fast / No Damage / Money)", "description.txt"),
-        encoding="utf-8")
     (combo / "description.txt").write_text(combo_desc, encoding="utf-8")
     combo_out = SHARE / f"ConvoyFunPack_v{VERSION}.scs"
     zip_mod(combo, combo_out)

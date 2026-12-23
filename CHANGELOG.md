@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.7 — 2026-12-23
+
+- **DLC trucks added**: Volvo FH 2021/2024, Scania S 2024, MAN TGX 2020, DAF 2021/XD/XF Electric, Iveco S-Way, Renault E-Tech T
+- 203 engines and 195 gearboxes now modified (base + DLC)
+- Fixed: removed invalid `manifest.sii` that produced `The unit name ... is in wrong format` in `game.log.txt`
+- No fuel/AdBlue, no damage, rich jobs, bank loans, no police fines unchanged
+- 4× calibrated torque, 0–100 km/h ~5.7–6.1 s, 200 km/h cap
+
 ## 1.6 — 2026-12-23
 
 - Torque raised to **4× calibrated** on all 158 engines

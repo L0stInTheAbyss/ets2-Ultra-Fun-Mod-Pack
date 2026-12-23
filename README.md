@@ -2,7 +2,7 @@
 
 ![banner](assets/banner.png)
 
-[![Download](https://img.shields.io/badge/Download-v1.6-ff7a1a?style=for-the-badge&logo=github)](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v1.7-ff7a1a?style=for-the-badge&logo=github)](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
 [![ETS2](https://img.shields.io/badge/ETS2-1.62.x-1f6feb?style=flat-square)](#requirements)
 [![Convoy](https://img.shields.io/badge/Convoy-ready-2ea043?style=flat-square)](#convoy-checklist)
 [![License](https://img.shields.io/badge/license-MIT-ff7a1a?style=flat-square)](LICENSE)
@@ -20,7 +20,7 @@ session scripts, only definition data.
 
 | Module | What it does |
 |---|---|
-| **Fast Trucks** | All **158 engines** calibrated with **4× torque** → **0–100 km/h in ~5.7–6.1 s** solo (reference: 12-speed gearbox, 8.5 t tractor). All **154 gearboxes** with differential ×0.8 and top gear ×0.8. |
+| **Fast Trucks** | All **203 engines** calibrated with **4× torque** → **0–100 km/h in ~5.7–6.1 s** solo (diesel; electric ~3–4 s). All **195 gearboxes** with differential ×0.8 and top gear ×0.8. Covers base trucks **and** DLC trucks: Volvo FH 2021/2024, Scania S 2024, MAN TGX 2020, DAF 2021/XD/XF Electric, Iveco S-Way, Renault E-Tech T. |
 | **Top Speed** | **200 km/h cap** via `truck_speed_limit: 200`. Keep **Truck Speed Limiter ON** in *Options → Gameplay*. Without the limiter: 214–338 km/h depending on engine/gearbox. |
 | **No Damage** | All 39 collision damage and wear values set to `0.0` (truck, trailer, cargo, side/roof, fixable + unfixable). Used-truck dealer offers spawn with 0 % wear. |
 | **No Fuel** | `consumption_coef: 0.0` and `adblue_consumption: 0.0` on every engine — **0.0 L/100 km**, no AdBlue, tank stays full. |
@@ -32,12 +32,12 @@ session scripts, only definition data.
 ## Download
 
 - **Latest release:** [Releases](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
-- **Main mod:** [`dist/ConvoyFunPack_v1.6.scs`](dist/ConvoyFunPack_v1.6.scs)
-- **Buddy bundle:** [`dist/ConvoyFunPack_v1.6_Buddy.zip`](dist/ConvoyFunPack_v1.6_Buddy.zip)
+- **Main mod:** [`dist/ConvoyFunPack_v1.7.scs`](dist/ConvoyFunPack_v1.7.scs)
+- **Buddy bundle:** [`dist/ConvoyFunPack_v1.7_Buddy.zip`](dist/ConvoyFunPack_v1.7_Buddy.zip)
   (contains the pack + optional single-feature mods + install notes)
-- **Single-feature mods:** [`ConvoyFastTrucks_v1.6.scs`](dist/ConvoyFastTrucks_v1.6.scs),
-  [`ConvoyNoDamage_v1.6.scs`](dist/ConvoyNoDamage_v1.6.scs),
-  [`ConvoyRichMoney_v1.6.scs`](dist/ConvoyRichMoney_v1.6.scs)
+- **Single-feature mods:** [`ConvoyFastTrucks_v1.7.scs`](dist/ConvoyFastTrucks_v1.7.scs),
+  [`ConvoyNoDamage_v1.7.scs`](dist/ConvoyNoDamage_v1.7.scs),
+  [`ConvoyRichMoney_v1.7.scs`](dist/ConvoyRichMoney_v1.7.scs)
 
 > ⚠️ Use **either** `ConvoyFunPack` **or** the single-feature mods — not both.
 > For Convoy, both players must have the same files enabled.
@@ -45,7 +45,7 @@ session scripts, only definition data.
 ## Installation (both players)
 
 1. **Close ETS2** completely.
-2. Copy `ConvoyFunPack_v1.6.scs` to:
+2. Copy `ConvoyFunPack_v1.7.scs` to:
    ```
    Documents\Euro Truck Simulator 2\mod\
    ```
@@ -56,9 +56,13 @@ session scripts, only definition data.
 7. *Options → Gameplay* → keep **Truck Speed Limiter ON** → top speed is exactly **200 km/h**.
 8. Host starts a Convoy; your buddy joins.
 
+> **Upgrading from v1.6?** v1.6 had an invalid `manifest.sii` and did not cover DLC trucks.
+> v1.7 removes the manifest and adds all DLC truck engines. Remove the old file,
+> copy v1.7, enable it and restart.
+
 ## Convoy checklist
 
-- [x] **Same `.scs` file and version** on both PCs (`v1.6`)
+- [x] **Same `.scs` file and version** on both PCs (`v1.7`)
 - [x] Only this mod pack enabled (or identical single-feature selection)
 - [x] Both restarted the game after enabling
 - [x] Same game version: **1.62.x**
@@ -83,11 +87,13 @@ session scripts, only definition data.
   Gearing: differential ×0.8, top gear ×0.8. Without the limiter, the model tops out at
   214–338 km/h depending on engine and gearbox.
 - Real in-game times may differ slightly from the simulation.
+- **No manifest file** is used (v1.6 manifest caused a log error); the game loads the pack as a normal user mod.
 
 ## Version history
 
 | Version | Highlights |
 |---|---|
+| **1.7** | DLC truck engines + gearboxes added (203 engines / 195 gearboxes), invalid manifest removed |
 | **1.6** | 4× calibrated torque, 0–100 ~6 s, 200 km/h cap, no fuel/AdBlue |
 | 1.5 | 1.5× calibrated torque, 0–100 ~8 s, 200 km/h cap |
 | 1.4 | 8× torque, top speed ~2× (cap 1000), salary base 100k €/km |
@@ -110,6 +116,15 @@ python scripts\build_mods.py
 ```
 
 Outputs are written to `dist/`. Full instructions: [docs/BUILD.md](docs/BUILD.md).
+
+## Troubleshooting
+
+- **Game says mod mounted but nothing changes?** Enable only `ConvoyFunPack_v1.7.scs`, restart ETS2, and check
+  `Documents\Euro Truck Simulator 2\game.log.txt`: there should be **no** `manifest.sii` error.
+- **Still damaged?** Existing damage is saved in your profile. Visit a service station and repair
+  truck + trailer once; new damage stays at 0 %.
+- **DLC truck?** v1.7 covers all current DLC trucks; v1.6 did not.
+- **Convoy join fails?** Both players need the exact same v1.7 file and only this mod enabled.
 
 ## Notes & limitations
 
