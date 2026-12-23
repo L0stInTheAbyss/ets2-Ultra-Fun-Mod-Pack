@@ -1,4 +1,4 @@
-CONVOY FUN PACK v1.7 - Fast Trucks + No Damage + Rich Jobs
+CONVOY FUN PACK v1.8 - Fast Trucks + No Damage + Rich Jobs
 
 FAST TRUCKS (ETS2 1.62.x)
 - 4x kalibriertes Drehmoment pro Motor (alle 203: Basis + DLC-Trucks) -> 0-100 km/h in ca. 6,1 s (Solo-Traktor)
@@ -32,14 +32,18 @@ Convoy: Host startet die Sitzung, der Freund tritt bei.
 Nur Def-Aenderungen (keine Map/Session) -> Convoy-kompatibel.
 Mods deaktivieren Achievements; vorher Savegame-Backup empfohlen.
 
-RICH JOBS / VIEL GELD (ETS2 1.62.x)
+RICH JOBS + 10x XP (ETS2 1.62.x)
 - Job-Einnahmen: 100.000 EUR Basis pro km (statt 15) + 100.000 EUR Fixanteil (mit x2 Koeffizient effektiv ~200.000 EUR/km)
 - Alle Frachtmarkt-/Quickjob-Koeffizienten verdoppelt
+- 10x XP: Lieferung 10.0/km (statt 1.0), Freies Fahren 5.0/km, Strassenentdeckung 8.0/km, Park-Boni x10
+- Kein XP-Abzug fuer Beschaedigung (exp_damaged_cargo 0)
 - Keine Strafen/Kosten: Cargo-Schaden, Abbruch, Abschleppen, Tanken, Laden = 0
 - Keine Polizei-Bussgelder/Blitzer/Bussgeldkamera (police_data.sii)
 - Lieferfristen extrem grosszuegig
 - Bank: Kredite 5 Mio / 25 Mio / 100 Mio / 400 Mio EUR bei 0% Zins (520 Wochen)
-- Ein Job = zig Millionen; zusaetzlich sofort Kredit moeglich.
+- WICHTIG: Job-Preis wird beim Erzeugen des Angebots fixiert. Alte offene Jobs behalten ihren alten Preis!
+  Nach Mod-Aenderung einmal die Wirtschaft zuruecksetzen (g_force_economy_reset 1 in config_local.cfg)
+  oder schlafen/Zeit vergehen lassen -> neue Angebote zeigen die neuen Preise.
 Gleiche Datei bei BEIDEN Spielern in:
   Dokumente\Euro Truck Simulator 2\mod\
 

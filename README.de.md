@@ -2,7 +2,7 @@
 
 ![Banner](assets/banner.png)
 
-[![Download](https://img.shields.io/badge/Download-v1.7-ff7a1a?style=for-the-badge&logo=github)](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v1.8-ff7a1a?style=for-the-badge&logo=github)](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
 
 Ein **einziges, Convoy-kompatibles Mod-Pack** für Euro Truck Simulator 2 **1.62.x**:
 schnelle Trucks, kein Schaden, kein Sprit, viel Geld, 0-%-Kredite und keine
@@ -20,18 +20,19 @@ keine Map- oder Session-Skripte.
 | **Kein Schaden** | Alle 39 Schadens-/Verschleißwerte = `0.0`; Gebrauchtwagen mit 0 % Wear. |
 | **Kein Sprit** | `consumption_coef: 0.0` + `adblue_consumption: 0.0` bei allen Motoren. |
 | **Reiches Geld** | Basis **100.000 €/km** + ×2 Koeffizient (≈ **200.000 €/km** effektiv) + 100.000 € fix; keine Kosten; Bankkredite 5/25/100/400 Mio € bei **0 % Zins**; keine Polizeibußgelder. |
+| **10x XP** | `exp_cargo_delivery: 10.0` (statt 1,0/km), `exp_free_roam: 5.0`, `exp_road_discovery: 8.0`, Park-Boni x10, kein XP-Abzug bei Schaden. Ein 526-km-Job gibt ~5.260 EP statt 526. |
 | **Convoy** | Nur Def-Änderungen. Gleiche `.scs` bei beiden Spielern = synchroner Mod-Satz. |
 
 ## Download
 
 - **Release:** [Releases](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
-- **Hauptmod:** [`dist/ConvoyFunPack_v1.7.scs`](dist/ConvoyFunPack_v1.7.scs)
-- **Buddy-Paket:** [`dist/ConvoyFunPack_v1.7_Buddy.zip`](dist/ConvoyFunPack_v1.7_Buddy.zip)
+- **Hauptmod:** [`dist/ConvoyFunPack_v1.8.scs`](dist/ConvoyFunPack_v1.8.scs)
+- **Buddy-Paket:** [`dist/ConvoyFunPack_v1.8_Buddy.zip`](dist/ConvoyFunPack_v1.8_Buddy.zip)
 
 ## Installation (beide Spieler)
 
 1. ETS2 komplett schließen.
-2. `ConvoyFunPack_v1.7.scs` nach `Dokumente\Euro Truck Simulator 2\mod\` kopieren.
+2. `ConvoyFunPack_v1.8.scs` nach `Dokumente\Euro Truck Simulator 2\mod\` kopieren.
 3. ETS2 starten → **Mod-Manager**.
 4. Alte/überschneidende Mods deaktivieren, **Convoy Fun Pack** aktivieren.
 5. **Übernehmen** → Profil laden → **Spiel neu starten**.
@@ -40,7 +41,7 @@ keine Map- oder Session-Skripte.
 
 ## Convoy-Checkliste
 
-- [x] Gleiche `.scs` und Version (`v1.7`) bei beiden
+- [x] Gleiche `.scs` und Version (`v1.8`) bei beiden
 - [x] Nur dieses Pack aktiv (oder identische Einzelmods)
 - [x] Beide nach dem Aktivieren neu gestartet
 - [x] Gleiche Spielversion **1.62.x**
@@ -48,12 +49,21 @@ keine Map- oder Session-Skripte.
 
 ## Fehlerbehebung
 
-- **Mod geladen, aber keine Wirkung?** Nur `ConvoyFunPack_v1.7.scs` aktivieren, Spiel neu starten und in
+- **Vergütung sieht noch wie Vanilla aus?** Der Preis eines Jobs wird beim Erzeugen des Angebots fixiert.
+  Alte Jobs/Angebote aus einem früheren Save behalten den alten Preis. Neuestes Save laden, dann einmal
+  Wirtschaft zurücksetzen: ETS2 schließen, in `profiles\<id>\config_local.cfg`
+  `uset g_force_economy_reset "1"` setzen, Spiel starten und Profil laden. Danach ist der Frachtmarkt
+  mit neuen Preisen gefüllt (du landest in deiner Garage). Schlafen/Zeit vergehen lassen erledigt das
+  ebenfalls (Angebote sind jetzt 60-180 Spielminuten gültig).
+- **Trotzdem Schaden / Sprit verbraucht?** Alte Jobs/Saves behalten bereits eingetragenen Schaden und
+  Verbrauch. Truck einmal reparieren; neuer Schaden/Verbrauch bleibt bei 0.
+
+- **Mod geladen, aber keine Wirkung?** Nur `ConvoyFunPack_v1.8.scs` aktivieren, Spiel neu starten und in
   `Dokumente\Euro Truck Simulator 2\game.log.txt` prüfen: kein `manifest.sii`-Fehler mehr.
 - **Trotzdem Schaden?** Bereits vorhandener Schaden steckt im Save: einmal in der Werkstatt Truck + Trailer
   reparieren, danach bleibt neuer Schaden bei 0 %.
-- **DLC-Truck?** Ab v1.7 sind alle aktuellen DLC-Trucks dabei.
-- **Convoy-Beitritt klappt nicht?** Beide brauchen exakt dieselbe v1.7-Datei und nur diese Mod.
+- **DLC-Truck?** Ab v1.8 sind alle aktuellen DLC-Trucks dabei.
+- **Convoy-Beitritt klappt nicht?** Beide brauchen exakt dieselbe v1.8-Datei und nur diese Mod.
 
 ## Hinweise
 

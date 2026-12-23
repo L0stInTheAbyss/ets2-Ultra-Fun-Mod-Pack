@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8 - 2026-12-23
+
+- **10x XP**: `exp_cargo_delivery` 10.0/km (instead of 1.0), `exp_free_roam` 5.0, `exp_road_discovery` 8.0,
+  parking bonuses x10, `exp_damaged_cargo` 0 / factor 0.0 (no XP loss for cargo damage)
+- Job offer validity lowered to 60-180 game minutes -> stale offers expire and new prices appear sooner
+- Note: job payout is fixed when an offer is generated; old jobs/offers keep the old price.
+  Use `g_force_economy_reset "1"` in `config_local.cfg` (or sleep) once to repopulate the job board.
+- Everything from v1.7 unchanged (203 engines / 195 gearboxes, no fuel, no damage, bank loans, no fines, 200 km/h cap)
+
+
 ## 1.7 — 2026-12-23
 
 - **DLC trucks added**: Volvo FH 2021/2024, Scania S 2024, MAN TGX 2020, DAF 2021/XD/XF Electric, Iveco S-Way, Renault E-Tech T

@@ -8,7 +8,7 @@ SRC = Path(os.environ.get("ETS2_DEF_DIR", str(ROOT / "game_defs" / "def")))
 BUILD = ROOT / "build"
 SHARE = ROOT / "dist"
 MOD_INSTALL = Path(os.environ.get("ETS2_MOD_DIR", str(Path.home() / "Documents" / "Euro Truck Simulator 2" / "mod")))
-VERSION = "1.7"
+VERSION = "1.8"
 TORQUE_MULT = 2.5  # fallback if torque_calibration.json is missing
 TORQUE_BOOST = 4.0  # 0-100 ~6.1s, top speed capped at 200
 CAL_PATH = ROOT / "scripts" / "torque_calibration.json"
@@ -182,6 +182,22 @@ def build_money(build_dir: Path, stats: dict):
         ("late_delivery_max_overtime[0]", "100000"),
         ("late_delivery_max_overtime[1]", "100000"),
         ("late_delivery_max_overtime[2]", "100000"),
+        # --- XP x10 (delivery, free roam, road discovery, parking) ---
+        ("exp_cargo_delivery", "10.0"),
+        ("exp_free_roam", "5.0"),
+        ("exp_road_discovery", "8.0"),
+        ("exp_park_bonus", "150"),
+        ("exp_park_bonus_medium", "400"),
+        ("exp_park_bonus_hard", "900"),
+        ("exp_park_double_bonus", "200"),
+        ("exp_park_double_bonus_medium", "600"),
+        ("exp_park_double_bonus_hard", "1700"),
+        ("exp_park_load_bonus", "150"),
+        ("exp_damaged_cargo", "0"),
+        ("exp_damaged_cargo_factor", "0.0"),
+        # offers expire faster -> new prices appear sooner
+        ("cargo_validity_min", "60"),
+        ("cargo_validity_max", "180"),
     ]
     total = 0
     for key, val in edits:
@@ -272,14 +288,18 @@ DESC_NODAMAGE = """NO DAMAGE (ETS2 1.62.x)
 - Bereits vorhandener Schaden wird NICHT zurueckgesetzt: einmal reparieren, danach bleibt 0%.
 """ + DESC_COMMON
 
-DESC_MONEY = """RICH JOBS / VIEL GELD (ETS2 1.62.x)
+DESC_MONEY = """RICH JOBS + 10x XP (ETS2 1.62.x)
 - Job-Einnahmen: 100.000 EUR Basis pro km (statt 15) + 100.000 EUR Fixanteil (mit x2 Koeffizient effektiv ~200.000 EUR/km)
 - Alle Frachtmarkt-/Quickjob-Koeffizienten verdoppelt
+- 10x XP: Lieferung 10.0/km (statt 1.0), Freies Fahren 5.0/km, Strassenentdeckung 8.0/km, Park-Boni x10
+- Kein XP-Abzug fuer Beschaedigung (exp_damaged_cargo 0)
 - Keine Strafen/Kosten: Cargo-Schaden, Abbruch, Abschleppen, Tanken, Laden = 0
 - Keine Polizei-Bussgelder/Blitzer/Bussgeldkamera (police_data.sii)
 - Lieferfristen extrem grosszuegig
 - Bank: Kredite 5 Mio / 25 Mio / 100 Mio / 400 Mio EUR bei 0% Zins (520 Wochen)
-- Ein Job = zig Millionen; zusaetzlich sofort Kredit moeglich.
+- WICHTIG: Job-Preis wird beim Erzeugen des Angebots fixiert. Alte offene Jobs behalten ihren alten Preis!
+  Nach Mod-Aenderung einmal die Wirtschaft zuruecksetzen (g_force_economy_reset 1 in config_local.cfg)
+  oder schlafen/Zeit vergehen lassen -> neue Angebote zeigen die neuen Preise.
 """ + DESC_COMMON
 
 
@@ -300,7 +320,7 @@ def main():
     specs = [
         ("ConvoyFastTrucks", "convoy_fast_trucks", "Convoy Fast Trucks", DESC_FAST, build_fast),
         ("ConvoyNoDamage", "convoy_no_damage", "Convoy No Damage", DESC_NODAMAGE, build_nodamage),
-        ("ConvoyRichMoney", "convoy_rich_money", "Convoy Rich Jobs (Money)", DESC_MONEY, build_money),
+        ("ConvoyRichMoney", "convoy_rich_money", "Convoy Rich Jobs (Money + 10x XP)", DESC_MONEY, build_money),
     ]
     made = []
     for folder, unit, title, desc, builder in specs:

@@ -73,10 +73,10 @@ The builder reads `scripts/torque_calibration.json` and applies:
 Outputs in `dist/`:
 
 ```
-ConvoyFunPack_v1.7.scs          (all features)
-ConvoyFastTrucks_v1.7.scs       (engines + gearboxes + speed limit + fuel)
-ConvoyNoDamage_v1.7.scs         (damage + used trucks)
-ConvoyRichMoney_v1.7.scs        (economy + bank + police)
+ConvoyFunPack_v1.8.scs          (all features)
+ConvoyFastTrucks_v1.8.scs       (engines + gearboxes + speed limit + fuel)
+ConvoyNoDamage_v1.8.scs         (damage + used trucks)
+ConvoyRichMoney_v1.8.scs        (economy + bank + police)
 README_Convoy.txt
 ```
 
