@@ -14,7 +14,7 @@ TORQUE_BOOST = 4.0  # 0-100 ~6.1s, top speed capped at 200
 CAL_PATH = ROOT / "scripts" / "torque_calibration.json"
 CAL = json.loads(CAL_PATH.read_text(encoding="utf-8")) if CAL_PATH.is_file() else {}
 COMPAT = "1.62.*"
-AUTHOR = "OD-999"
+AUTHOR = "L0stInTheAbyss"
 
 for d in (BUILD, SHARE):
     d.mkdir(parents=True, exist_ok=True)

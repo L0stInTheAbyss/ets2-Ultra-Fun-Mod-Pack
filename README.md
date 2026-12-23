@@ -2,7 +2,7 @@
 
 ![banner](assets/banner.png)
 
-[![Download](https://img.shields.io/badge/Download-v1.8-ff7a1a?style=for-the-badge&logo=github)](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v1.8-ff7a1a?style=for-the-badge&logo=github)](https://github.com/L0stInTheAbyss/ets2-Ultra-Fun-Mod-Pack/releases/latest)
 [![ETS2](https://img.shields.io/badge/ETS2-1.62.x-1f6feb?style=flat-square)](#requirements)
 [![Convoy](https://img.shields.io/badge/Convoy-ready-2ea043?style=flat-square)](#convoy-checklist)
 [![License](https://img.shields.io/badge/license-MIT-ff7a1a?style=flat-square)](LICENSE)
@@ -32,7 +32,7 @@ session scripts, only definition data.
 
 ## Download
 
-- **Latest release:** [Releases](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
+- **Latest release:** [Releases](https://github.com/L0stInTheAbyss/ets2-Ultra-Fun-Mod-Pack/releases/latest)
 - **Main mod:** [`dist/ConvoyFunPack_v1.8.scs`](dist/ConvoyFunPack_v1.8.scs)
 - **Buddy bundle:** [`dist/ConvoyFunPack_v1.8_Buddy.zip`](dist/ConvoyFunPack_v1.8_Buddy.zip)
   (contains the pack + optional single-feature mods + install notes)

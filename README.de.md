@@ -2,7 +2,7 @@
 
 ![Banner](assets/banner.png)
 
-[![Download](https://img.shields.io/badge/Download-v1.8-ff7a1a?style=for-the-badge&logo=github)](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v1.8-ff7a1a?style=for-the-badge&logo=github)](https://github.com/L0stInTheAbyss/ets2-Ultra-Fun-Mod-Pack/releases/latest)
 
 Ein **einziges, Convoy-kompatibles Mod-Pack** für Euro Truck Simulator 2 **1.62.x**:
 schnelle Trucks, kein Schaden, kein Sprit, viel Geld, 0-%-Kredite und keine
@@ -25,7 +25,7 @@ keine Map- oder Session-Skripte.
 
 ## Download
 
-- **Release:** [Releases](https://github.com/OD-999/ets2-convoy-fun-pack/releases/latest)
+- **Release:** [Releases](https://github.com/L0stInTheAbyss/ets2-Ultra-Fun-Mod-Pack/releases/latest)
 - **Hauptmod:** [`dist/ConvoyFunPack_v1.8.scs`](dist/ConvoyFunPack_v1.8.scs)
 - **Buddy-Paket:** [`dist/ConvoyFunPack_v1.8_Buddy.zip`](dist/ConvoyFunPack_v1.8_Buddy.zip)
 
